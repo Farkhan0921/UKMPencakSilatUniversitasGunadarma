@@ -34,6 +34,7 @@ rel="stylesheet">
 
     <div class="container nav-wrapper">
 
+        <!-- Logo -->
         <div class="logo">
 
             <img src="../assets/img/mp.png" alt="Logo UKM">
@@ -42,15 +43,19 @@ rel="stylesheet">
 
                 UKM Pencak Silat
 
-                <span>
-                    Universitas Gunadarma
-                </span>
+                <span>Universitas Gunadarma</span>
 
             </div>
 
         </div>
 
-        <nav class="menu">
+        <!-- Tombol Hamburger -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- Menu -->
+        <nav class="menu" id="menu">
 
             <a href="index.php">Home</a>
             <a href="profil.php">Profil</a>
@@ -60,11 +65,8 @@ rel="stylesheet">
             <a href="upload_berkas.php">Upload Berkas</a>
 
             <a href="../admin/login.php" class="login-btn">
-
                 <i class="fa fa-user"></i>
-
                 Login
-
             </a>
 
         </nav>
@@ -124,6 +126,9 @@ rel="stylesheet">
 <!-- FOOTER -->
 
 <?php include '../includes/footer.php'; ?>
+
+<script src="../assets/js/script.js"></script>
+<script src="../assets/js/chatbot.js"></script>
 
 </body>
 </html>

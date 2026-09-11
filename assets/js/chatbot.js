@@ -68,6 +68,7 @@ reply =
 
 else if(
     text.includes("biaya")||
+    text.includes("pendaftaran")||
     text.includes("bayar")){
 
 reply =

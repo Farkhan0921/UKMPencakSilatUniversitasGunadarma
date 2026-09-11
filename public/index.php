@@ -24,36 +24,43 @@
     <!-- =========================
          NAVBAR
     ========================== -->
-    <header class="navbar">
-        <div class="container nav-wrapper">
+ <header class="navbar">
 
-            <div class="logo">
-                <img src="../assets/img/mp.png" alt="Logo UKM">
+    <div class="container nav-wrapper">
 
-                 <div class="logo-text">
+        <div class="logo">
+            <img src="../assets/img/mp.png">
 
+            <div class="logo-text">
                 UKM Pencak Silat
-                <span>
-                    Universitas Gunadarma
-                </span>
+                <span>Universitas Gunadarma</span>
             </div>
-
-            <nav class="menu">
-                <a href="index.php">Home</a>
-                <a href="profil.php">Profil</a>
-                <a href="pengumuman.php">Pengumuman</a>
-                <a href="pendaftaran.php">Pendaftaran</a>
-                <a href="galeri.php">Galeri</a>
-                <a href="upload_berkas.php">Upload Berkas</a>
-
-                <a href="../admin/login.php" class="login-btn">
-                    <i class="fa fa-user"></i>
-                    Login
-                </a>
-            </nav>
-
         </div>
-    </header>
+
+        <!-- Tombol Hamburger -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <nav class="menu" id="menu">
+
+            <a href="index.php">Home</a>
+            <a href="profil.php">Profil</a>
+            <a href="pengumuman.php">Pengumuman</a>
+            <a href="pendaftaran.php">Pendaftaran</a>
+            <a href="galeri.php">Galeri</a>
+            <a href="upload_berkas.php">Upload Berkas</a>
+
+            <a href="../admin/login.php" class="login-btn">
+                <i class="fa fa-user"></i>
+                Login
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
 
     <!-- =========================
          HERO SECTION
@@ -67,10 +74,8 @@
             <small>UNIVERSITAS GUNADARMA</small>
 
             <h1>
-                UKM Pencak Silat
-                Universitas Gunadarma
+                UKM Pencak Silat 
             </h1>
-
             <p>
                 Disiplin Tradisi, Prestasi Modern.
                 Bergabunglah dengan komunitas bela diri
@@ -134,8 +139,12 @@
     ========================== -->
     <?php include '../includes/footer.php'; ?>
 
+    <!-- JS Navbar -->
+<script src="../assets/js/script.js"></script>
+
     <!-- JS -->
     <script src="../assets/js/chatbot.js"></script>
+
 
 </body>
 

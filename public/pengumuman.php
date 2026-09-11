@@ -28,10 +28,15 @@ rel="stylesheet">
 </head>
 <body>
 
+<!-- =========================
+     NAVBAR
+========================= -->
+
 <header class="navbar">
 
     <div class="container nav-wrapper">
 
+        <!-- Logo -->
         <div class="logo">
 
             <img src="../assets/img/mp.png" alt="Logo UKM">
@@ -40,15 +45,19 @@ rel="stylesheet">
 
                 UKM Pencak Silat
 
-                <span>
-                    Universitas Gunadarma
-                </span>
+                <span>Universitas Gunadarma</span>
 
             </div>
 
         </div>
 
-        <nav class="menu">
+        <!-- Tombol Hamburger -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- Menu -->
+        <nav class="menu" id="menu">
 
             <a href="index.php">Home</a>
             <a href="profil.php">Profil</a>
@@ -57,8 +66,7 @@ rel="stylesheet">
             <a href="galeri.php">Galeri</a>
             <a href="upload_berkas.php">Upload Berkas</a>
 
-            <a href="../admin/login.php"
-            class="login-btn">
+            <a href="../admin/login.php" class="login-btn">
 
                 <i class="fa fa-user"></i>
 
@@ -139,6 +147,10 @@ rel="stylesheet">
 </section>
 
 <?php include '../includes/footer.php'; ?>
+
+<!-- Javascript -->
+<script src="../assets/js/script.js"></script>
+<script src="../assets/js/chatbot.js"></script>
 
 </body>
 </html>
